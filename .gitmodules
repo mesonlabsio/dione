@@ -1,0 +1,8 @@
+[submodule "dione-orchestrator"]
+	path = dione-orchestrator
+	url = git@github.com:mesonlabsio/dione-orchestrator.git
+	branch = develop
+[submodule "dione-worker"]
+	path = dione-worker
+	url = git@github.com:mesonlabsio/dione-worker.git
+	branch = develop
